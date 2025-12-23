@@ -1,0 +1,15 @@
+
+html {
+  background-color: #2e3440;
+  color: WHITE;
+}
+
+body {
+  display: grid;
+  grid-template-rows: 
+}
+
+#terminal {
+  border: 2px solid;
+}
+
